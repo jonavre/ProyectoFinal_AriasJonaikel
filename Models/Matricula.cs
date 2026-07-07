@@ -10,7 +10,10 @@ namespace ProyectoFinal_AriasJonaikel.Models
 
         public DateTime Fecha { get; set; }
 
-        public string EstudianteId { get; set; }
+        public int EstudianteId { get; set; }
+
+        [ForeignKey("EstudianteId")]
+        public Estudiante? Estudiante { get; set; }
 
         public int IdCurso { get; set; }
 

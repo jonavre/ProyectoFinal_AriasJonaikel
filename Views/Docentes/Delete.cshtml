@@ -1,0 +1,37 @@
+@model ProyectoFinal_AriasJonaikel.Models.Docente
+
+@{
+    ViewData["Title"] = "Eliminar Docente";
+}
+
+<h1>Eliminar Docente</h1>
+
+<h3>¿Está seguro de que desea eliminar este docente?</h3>
+
+<div>
+    <h4>Docente</h4>
+    <hr />
+
+    <dl class="row">
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Nombre)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Nombre)
+        </dd>
+
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Correo)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Correo)
+        </dd>
+    </dl>
+
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="IdDocente" />
+
+        <input type="submit" value="Eliminar" class="btn btn-danger" />
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>
