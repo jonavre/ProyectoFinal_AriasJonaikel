@@ -294,6 +294,41 @@ namespace ProyectoFinal_AriasJonaikel.Data.Migrations
                     b.ToTable("Docentes");
                 });
 
+            modelBuilder.Entity("ProyectoFinal_AriasJonaikel.Models.Estudiante", b =>
+                {
+                    b.Property<int>("IdEstudiante")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("IdEstudiante"));
+
+                    b.Property<string>("Carnet")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<int?>("CarreraIdCarrera")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Correo")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("IdCarrera")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Nombre")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.HasKey("IdEstudiante");
+
+                    b.HasIndex("CarreraIdCarrera");
+
+                    b.ToTable("Estudiantes");
+                });
+
             modelBuilder.Entity("ProyectoFinal_AriasJonaikel.Models.Matricula", b =>
                 {
                     b.Property<int>("IdMatricula")
@@ -377,6 +412,15 @@ namespace ProyectoFinal_AriasJonaikel.Data.Migrations
                         .HasForeignKey("IdCarrera")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("Carrera");
+                });
+
+            modelBuilder.Entity("ProyectoFinal_AriasJonaikel.Models.Estudiante", b =>
+                {
+                    b.HasOne("ProyectoFinal_AriasJonaikel.Models.Carrera", "Carrera")
+                        .WithMany()
+                        .HasForeignKey("CarreraIdCarrera");
 
                     b.Navigation("Carrera");
                 });

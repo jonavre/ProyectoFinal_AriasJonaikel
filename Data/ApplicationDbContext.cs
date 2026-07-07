@@ -18,5 +18,7 @@ namespace ProyectoFinal_AriasJonaikel.Data
         public DbSet<Docente> Docentes { get; set; }
 
         public DbSet<Matricula> Matriculas { get; set; }
+
+        public DbSet<Estudiante> Estudiantes { get; set; }
     }
 }

@@ -1,0 +1,40 @@
+@model ProyectoFinal_AriasJonaikel.Models.Matricula
+
+@{
+    ViewData["Title"] = "Detalles de la Matrícula";
+}
+
+<h1>Detalles de la Matrícula</h1>
+
+<div>
+    <h4>Matrícula</h4>
+    <hr />
+
+    <dl class="row">
+        <dt class="col-sm-3">
+            @Html.DisplayNameFor(model => model.Fecha)
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Fecha)
+        </dd>
+
+        <dt class="col-sm-3">
+            Estudiante
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Estudiante.Nombre)
+        </dd>
+
+        <dt class="col-sm-3">
+            Curso
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Curso.Nombre)
+        </dd>
+    </dl>
+</div>
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.IdMatricula" class="btn btn-warning">Editar</a>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</div>
