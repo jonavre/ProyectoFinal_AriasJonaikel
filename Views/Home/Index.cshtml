@@ -1,8 +1,333 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Inicio";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container mt-5">
+
+    <!-- Presentación principal -->
+    <div class="text-center mb-5">
+
+        <h1 class="display-4 fw-bold">
+            Sistema de Matrícula Universitaria
+        </h1>
+
+        <p class="lead mt-3">
+            Plataforma web desarrollada con ASP.NET Core MVC orientada a la
+            gestión académica universitaria.
+        </p>
+
+        <p>
+            Este sistema permite administrar estudiantes, carreras, cursos,
+            docentes y procesos de matrícula mediante una aplicación web
+            organizada, segura y eficiente.
+        </p>
+
+    </div>
+
+
+    <!-- Descripción del proyecto -->
+    <div class="card shadow mb-5">
+
+        <div class="card-body">
+
+            <h2 class="card-title">
+                Descripción del Proyecto
+            </h2>
+
+            <p>
+                El Sistema de Matrícula Universitaria tiene como objetivo
+                digitalizar y facilitar los procesos académicos de una
+                institución universitaria.
+
+                La aplicación permite gestionar la información relacionada con
+                estudiantes, carreras disponibles, cursos académicos, docentes
+                y matrículas realizadas durante los periodos lectivos.
+            </p>
+
+            <p>
+                El proyecto está desarrollado utilizando la arquitectura
+                Modelo-Vista-Controlador (MVC) mediante ASP.NET Core MVC,
+                permitiendo una separación organizada entre la lógica del
+                sistema, la interfaz gráfica y el manejo de datos.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Objetivos -->
+    <div class="row mb-5">
+
+        <div class="col-md-6">
+
+            <div class="card shadow h-100">
+
+                <div class="card-body">
+
+                    <h3>
+                        Objetivo General
+                    </h3>
+
+                    <p>
+                        Diseñar e implementar un sistema de matrícula
+                        universitaria que permita gestionar estudiantes,
+                        carreras, cursos y docentes mediante una aplicación web
+                        desarrollada con ASP.NET Core MVC.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="col-md-6">
+
+            <div class="card shadow h-100">
+
+                <div class="card-body">
+
+                    <h3>
+                        Funcionalidades Principales
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            Gestión de estudiantes.
+                        </li>
+
+                        <li>
+                            Administración de carreras universitarias.
+                        </li>
+
+                        <li>
+                            Gestión de cursos académicos.
+                        </li>
+
+                        <li>
+                            Registro y administración de docentes.
+                        </li>
+
+                        <li>
+                            Control de matrículas.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <!-- Módulos del sistema -->
+
+    <h2 class="text-center mb-4">
+        Módulos del Sistema
+    </h2>
+
+
+    <div class="row g-4">
+
+
+        <div class="col-md-4">
+
+            <div class="card shadow text-center h-100">
+
+                <div class="card-body">
+
+                    <h4>
+                        Estudiantes
+                    </h4>
+
+                    <p>
+                        Registro y administración de estudiantes del sistema.
+                    </p>
+
+
+                    <a asp-controller="Estudiantes"
+                       asp-action="Index"
+                       class="btn btn-primary">
+
+                        Gestionar Estudiantes
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+        <div class="col-md-4">
+
+            <div class="card shadow text-center h-100">
+
+                <div class="card-body">
+
+                    <h4>
+                        Carreras
+                    </h4>
+
+                    <p>
+                        Administración de la oferta académica universitaria.
+                    </p>
+
+
+                    <a asp-controller="Carreras"
+                       asp-action="Index"
+                       class="btn btn-success">
+
+                        Gestionar Carreras
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+        <div class="col-md-4">
+
+            <div class="card shadow text-center h-100">
+
+                <div class="card-body">
+
+                    <h4>
+                        Cursos
+                    </h4>
+
+                    <p>
+                        Gestión de cursos pertenecientes a cada carrera.
+                    </p>
+
+
+                    <a asp-controller="Cursos"
+                       asp-action="Index"
+                       class="btn btn-warning">
+
+                        Gestionar Cursos
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+        <div class="col-md-4">
+
+            <div class="card shadow text-center h-100">
+
+                <div class="card-body">
+
+                    <h4>
+                        Docentes
+                    </h4>
+
+                    <p>
+                        Registro y administración del personal docente.
+                    </p>
+
+
+                    <a asp-controller="Docentes"
+                       asp-action="Index"
+                       class="btn btn-info">
+
+                        Gestionar Docentes
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+
+        <div class="col-md-4">
+
+            <div class="card shadow text-center h-100">
+
+                <div class="card-body">
+
+                    <h4>
+                        Matrículas
+                    </h4>
+
+                    <p>
+                        Registro y control de matrículas universitarias.
+                    </p>
+
+
+                    <a asp-controller="Matriculas"
+                       asp-action="Index"
+                       class="btn btn-danger">
+
+                        Gestionar Matrículas
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <!-- Tecnologías -->
+
+    <div class="card shadow mt-5 mb-5">
+
+        <div class="card-body text-center">
+
+            <h3>
+                Tecnologías utilizadas
+            </h3>
+
+
+            <p>
+                ASP.NET Core MVC |
+                Entity Framework Core |
+                SQL Server |
+                Bootstrap |
+                Razor Views |
+                GitHub
+            </p>
+
+
+        </div>
+
+    </div>
+
+
+
 </div>
